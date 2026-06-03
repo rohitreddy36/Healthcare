@@ -1,0 +1,212 @@
+{
+  "Common Cold": {
+    "follow_up": ["runny nose", "sneezing", "nasal congestion", "sore throat", "mild cough", "low fever", "headache", "fatigue", "watery eyes"],
+    "immediate": ["Slow down for the day", "Sip warm fluids", "Blow nose gently, one nostril at a time", "Keep tissues and a bin nearby"],
+    "home_care": ["Steam inhalation 1\u20132 times a day", "Warm salt-water gargle for throat", "Humidified room air", "Elevate head with an extra pillow at night"],
+    "diet": {
+      "include": ["Warm soups and broths", "Citrus fruits (vitamin C)", "Ginger or tulsi tea", "Light protein (eggs, dal, paneer)"],
+      "reduce": ["Very cold drinks", "Heavy fried food", "Excess sugar"],
+      "meals": {
+        "Breakfast": "Warm porridge with fruit and a small piece of ginger",
+        "Lunch": "Khichdi or vegetable soup with rice and a small portion of protein",
+        "Snack": "Herbal tea with a few nuts or a citrus fruit",
+        "Dinner": "Light soup, soft cooked vegetables, easy-to-digest carbs"
+      },
+      "why": "Warm fluids soothe the throat and help mucus drain; vitamin C and protein support recovery; cold and heavy foods can feel harder to tolerate while congested."
+    },
+    "activity": {"safe": ["Short slow walks indoors", "Gentle stretching", "Extra rest"], "avoid": ["Heavy workouts", "Long outdoor cardio in cold air"]},
+    "relief": ["Hydration through the day", "Warm showers for steam", "Rest the voice if throat is sore"],
+    "seek_care": ["Breathing becomes difficult or wheezy", "Fever stays above 39\u00b0C for more than 2 days", "Symptoms last more than 10 days or get worse after 5", "Severe sinus or ear pain", "You cannot keep fluids down"]
+  },
+  "Seasonal Flu": {
+    "follow_up": ["fever", "chills", "body pain", "headache", "dry cough", "sore throat", "fatigue", "loss of appetite", "sweating"],
+    "immediate": ["Rest in a quiet room", "Drink fluids steadily", "Track temperature 2\u20133 times a day", "Light clothing if feverish"],
+    "home_care": ["Cool compress on forehead if hot", "Warm fluids for throat", "Plenty of sleep", "Keep room well-ventilated"],
+    "diet": {
+      "include": ["Clear soups", "Soft rice or khichdi", "Bananas, curd, toast", "Coconut water or oral rehydration drinks"],
+      "reduce": ["Fried/spicy food", "Caffeine in excess", "Alcohol"],
+      "meals": {
+        "Breakfast": "Soft oats with banana",
+        "Lunch": "Khichdi with curd",
+        "Snack": "Coconut water and a few crackers",
+        "Dinner": "Vegetable soup and soft rice"
+      },
+      "why": "Body needs easy-to-digest energy and steady fluids while immune system is busy; heavy food can worsen nausea and fatigue."
+    },
+    "activity": {"safe": ["Bed rest", "Short slow walks once fever drops"], "avoid": ["Workouts", "Long travel", "Crowded spaces (to avoid spreading)"]},
+    "relief": ["Sleep is the strongest support", "Steady fluids", "Cool environment if feverish"],
+    "seek_care": ["Difficulty breathing or chest pain", "Fever above 39.5\u00b0C or lasting more than 3 days", "Confusion or severe weakness", "Cannot keep fluids down", "Symptoms improve and then get worse again"]
+  },
+  "Migraine": {
+    "follow_up": ["throbbing headache", "one sided head pain", "sensitivity to light", "sensitivity to sound", "nausea", "vomiting", "blurred vision", "dizziness"],
+    "immediate": ["Move to a dark, quiet room", "Lie down and close eyes", "Cool cloth on forehead or neck", "Sip water slowly"],
+    "home_care": ["Sleep if possible", "Avoid screens", "Gentle neck and shoulder stretches", "Note possible triggers (food, sleep, stress)"],
+    "diet": {
+      "include": ["Water steadily", "Light meals at regular times", "Magnesium-rich foods (nuts, leafy greens)"],
+      "reduce": ["Aged cheese, processed meat", "Excess caffeine", "Alcohol, especially red wine", "Skipping meals"],
+      "meals": {
+        "Breakfast": "Oats with banana and almonds",
+        "Lunch": "Rice with dal and leafy greens",
+        "Snack": "A handful of nuts and water",
+        "Dinner": "Light vegetable curry with roti"
+      },
+      "why": "Stable blood sugar, hydration, and avoiding common dietary triggers can reduce attack intensity for many people."
+    },
+    "activity": {"safe": ["Rest", "Slow breathing"], "avoid": ["Bright screens", "Loud environments", "Intense exercise during an attack"]},
+    "relief": ["Dark, quiet, cool space", "Steady hydration", "Regular sleep schedule"],
+    "seek_care": ["Sudden \"worst headache of life\"", "Headache with fever, stiff neck, rash, weakness, or confusion", "Headache after head injury", "New headache pattern after age 50", "Attacks getting more frequent or severe"]
+  },
+  "Tension Headache": {
+    "follow_up": ["headache", "tight band feeling", "neck stiffness", "shoulder tightness", "eye strain", "fatigue", "trouble concentrating"],
+    "immediate": ["Step away from screens", "Loosen shoulders and jaw", "Drink a glass of water", "Slow breaths for 2 minutes"],
+    "home_care": ["Warm compress on neck/shoulders", "Neck and shoulder stretches", "Short walk", "Check posture at your workstation"],
+    "diet": {"include": ["Water", "Regular meals", "Magnesium-rich foods"], "reduce": ["Excess caffeine", "Skipping meals"], "meals": {"Breakfast": "Eggs/oats with fruit", "Lunch": "Balanced plate with protein and veg", "Snack": "Nuts and water", "Dinner": "Light, not too late"}, "why": "Steady hydration, regular meals, and reduced caffeine can soften tension-type headaches."},
+    "activity": {"safe": ["Walking", "Light stretching", "Yoga"], "avoid": ["Long unbroken screen sessions", "Heavy lifting while in pain"]},
+    "relief": ["Posture breaks every 30\u201345 minutes", "Warmth on neck", "Sleep on time"],
+    "seek_care": ["Sudden very severe headache", "Headache with fever, weakness, vision changes, or confusion", "Daily headaches for more than a week", "Headache after a head injury"]
+  },
+  "Acid Reflux": {
+    "follow_up": ["heartburn", "chest burning", "sour taste", "burping", "cough at night", "throat irritation", "bloating"],
+    "immediate": ["Sit upright, do not lie down", "Sip plain water", "Loosen tight clothing", "Avoid bending forward"],
+    "home_care": ["Eat smaller, slower meals", "Finish dinner 2\u20133 hours before sleep", "Elevate head of bed slightly", "Identify trigger foods"],
+    "diet": {"include": ["Oats, bananas, melons", "Boiled vegetables", "Lean protein", "Plenty of water between meals"], "reduce": ["Very spicy or fried food", "Citrus and tomato in excess", "Carbonated drinks", "Coffee and alcohol"], "meals": {"Breakfast": "Oats with banana", "Lunch": "Rice, dal, soft vegetables", "Snack": "A pear or some plain crackers", "Dinner": "Light, early, low-spice"}, "why": "Smaller, less acidic meals and an upright posture reduce reflux into the food pipe."},
+    "activity": {"safe": ["Walking after meals"], "avoid": ["Lying down soon after eating", "Heavy core workouts on a full stomach"]},
+    "relief": ["Upright posture after meals", "Smaller portions", "Plain water"],
+    "seek_care": ["Chest pain with sweating, shortness of breath, or pain in arm/jaw \u2014 treat as urgent", "Difficulty swallowing", "Vomiting blood or black stools", "Unintended weight loss", "Symptoms most days for weeks"]
+  },
+  "Gastritis": {
+    "follow_up": ["stomach pain", "burning stomach", "nausea", "loss of appetite", "bloating", "vomiting", "indigestion"],
+    "immediate": ["Stop spicy/oily foods today", "Sip plain water slowly", "Avoid painkillers (NSAIDs) that irritate stomach", "Eat something bland if hungry"],
+    "home_care": ["Small frequent meals", "Avoid lying down right after eating", "Stress is a known trigger \u2014 slow your day"],
+    "diet": {"include": ["Bananas, rice, applesauce, toast", "Plain curd", "Boiled vegetables"], "reduce": ["Spicy, fried, very sour foods", "Coffee, alcohol, smoking", "Long fasting"], "meals": {"Breakfast": "Toast and banana", "Lunch": "Plain rice with curd and boiled veg", "Snack": "Apple or a few crackers", "Dinner": "Soft khichdi"}, "why": "Bland, smaller meals give an irritated stomach lining time to settle."},
+    "activity": {"safe": ["Light walking"], "avoid": ["Heavy workouts while in pain", "Skipping meals"]},
+    "relief": ["Bland diet for 1\u20132 days", "Smaller portions", "Reduce stress triggers"],
+    "seek_care": ["Severe or persistent pain", "Vomiting blood or coffee-ground vomit", "Black or tarry stools", "Unintended weight loss", "Symptoms lasting beyond a week"]
+  },
+  "Food Poisoning": {
+    "follow_up": ["vomiting", "diarrhea", "stomach cramps", "nausea", "fever", "weakness", "dehydration"],
+    "immediate": ["Sip small amounts of ORS or coconut water often", "Rest", "Do not force solid food right away", "Wash hands carefully"],
+    "home_care": ["Rehydrate steadily", "Reintroduce bland food slowly (BRAT: bananas, rice, applesauce, toast)", "Avoid dairy and fats for 24\u201348 hours"],
+    "diet": {"include": ["ORS, coconut water, clear broths", "Bananas, rice, toast", "Boiled potato"], "reduce": ["Dairy", "Spicy/fried foods", "Raw salads outside home for now"], "meals": {"Breakfast": "Toast and banana", "Lunch": "Plain rice with a little salt", "Snack": "Coconut water", "Dinner": "Khichdi"}, "why": "Replacing fluids and salts is the priority; gentle bland foods let the gut recover."},
+    "activity": {"safe": ["Rest"], "avoid": ["Workouts", "Long travel until hydrated"]},
+    "relief": ["Steady small sips of fluids", "Rest", "Plain food when ready"],
+    "seek_care": ["Signs of strong dehydration (very little urine, dizziness, confusion)", "Blood in stool or vomit", "High fever or severe abdominal pain", "Symptoms lasting more than 2\u20133 days", "In young children, elderly, pregnant, or immunocompromised \u2014 seek care sooner"]
+  },
+  "Viral Fever": {
+    "follow_up": ["fever", "body pain", "weakness", "headache", "fatigue", "sore throat", "chills", "joint pain"],
+    "immediate": ["Rest", "Drink fluids regularly", "Light clothing, cool room", "Track temperature"],
+    "home_care": ["Cool compress if very hot", "Warm fluids for sore throat", "Plenty of sleep"],
+    "diet": {"include": ["Soups, khichdi, soft fruits", "Coconut water/ORS", "Easy protein"], "reduce": ["Fried/spicy food", "Excess caffeine"], "meals": {"Breakfast": "Oats with fruit", "Lunch": "Khichdi", "Snack": "Coconut water", "Dinner": "Vegetable soup"}, "why": "Hydration and easy energy support the body while the immune system works."},
+    "activity": {"safe": ["Rest"], "avoid": ["Workouts", "Crowds"]},
+    "relief": ["Rest", "Fluids", "Cool environment"],
+    "seek_care": ["Difficulty breathing", "Very high or prolonged fever (>3 days)", "Confusion, severe weakness", "Rash with fever", "Cannot keep fluids down"]
+  },
+  "Allergic Rhinitis": {
+    "follow_up": ["sneezing", "itchy nose", "runny nose", "itchy eyes", "watery eyes", "nasal congestion", "throat itch"],
+    "immediate": ["Move away from likely trigger (dust, pollen, pet)", "Rinse face and hands", "Close windows on high-pollen days"],
+    "home_care": ["Saline nasal rinse", "Keep bedding clean, wash pillow covers often", "Use a damp cloth for dusting"],
+    "diet": {"include": ["Warm fluids", "Vitamin C-rich fruits", "Anti-inflammatory foods (leafy greens, turmeric)"], "reduce": ["Known personal trigger foods", "Excess dairy if it worsens congestion for you"], "meals": {"Breakfast": "Fruit and oats", "Lunch": "Rice with dal and greens", "Snack": "Citrus fruit", "Dinner": "Light vegetable curry"}, "why": "Reducing exposure and supporting general anti-inflammatory nutrition can ease daily symptoms."},
+    "activity": {"safe": ["Indoor exercise on high-pollen days"], "avoid": ["Long outdoor time during peak pollen", "Dusty environments"]},
+    "relief": ["Saline rinse", "Trigger avoidance", "Clean sleeping area"],
+    "seek_care": ["Wheezing or shortness of breath", "Symptoms disrupting sleep or work for weeks", "Recurring sinus infections", "Severe swelling around eyes or face"]
+  },
+  "Sinusitis": {
+    "follow_up": ["facial pain", "nasal congestion", "thick nasal discharge", "headache", "reduced smell", "fever", "ear pressure"],
+    "immediate": ["Warm compress over cheeks/forehead", "Steam inhalation", "Stay upright; avoid bending forward"],
+    "home_care": ["Saline nasal rinse 1\u20132x daily", "Humidified air", "Plenty of fluids"],
+    "diet": {"include": ["Warm soups", "Ginger/tulsi tea", "Vitamin C-rich fruits"], "reduce": ["Very cold drinks", "Excess dairy if it worsens congestion for you"], "meals": {"Breakfast": "Warm porridge", "Lunch": "Soup with rice", "Snack": "Herbal tea", "Dinner": "Light, warm meal"}, "why": "Warmth, steam, and hydration help mucus drain and reduce facial pressure."},
+    "activity": {"safe": ["Light walking"], "avoid": ["Air travel during severe blockage", "Heavy bending or lifting"]},
+    "relief": ["Steam", "Saline rinse", "Warmth on face"],
+    "seek_care": ["Severe facial swelling or vision changes", "High fever or stiff neck", "Symptoms beyond 10 days or worsening after initial improvement", "Repeated sinus infections"]
+  },
+  "Bronchitis": {
+    "follow_up": ["persistent cough", "mucus production", "chest discomfort", "fatigue", "mild fever", "wheezing", "shortness of breath"],
+    "immediate": ["Rest", "Warm fluids", "Avoid smoke and strong fumes", "Humidified air"],
+    "home_care": ["Steam inhalation", "Sleep with head slightly elevated", "Hydrate steadily"],
+    "diet": {"include": ["Warm soups, broths", "Honey in warm water (adults)", "Vitamin C-rich fruits"], "reduce": ["Cold drinks", "Smoking and second-hand smoke"], "meals": {"Breakfast": "Warm porridge", "Lunch": "Soup with soft rice", "Snack": "Warm herbal tea", "Dinner": "Light soup"}, "why": "Warm fluids and humidified air ease airway irritation and help clear mucus."},
+    "activity": {"safe": ["Rest", "Slow walks once breathing is comfortable"], "avoid": ["Cardio while coughing heavily", "Smoky/dusty places"]},
+    "relief": ["Steam", "Warm fluids", "Avoiding irritants"],
+    "seek_care": ["Shortness of breath at rest or wheezing", "High fever or cough lasting beyond 3 weeks", "Coughing up blood", "Chest pain", "Pre-existing heart or lung condition"]
+  },
+  "Pharyngitis": {
+    "follow_up": ["sore throat", "pain while swallowing", "throat redness", "mild fever", "swollen glands", "hoarseness"],
+    "immediate": ["Warm salt-water gargle", "Sip warm fluids", "Rest the voice"],
+    "home_care": ["Honey in warm water (adults)", "Humidified air", "Avoid smoke and very cold drinks"],
+    "diet": {"include": ["Warm soups", "Soft foods", "Herbal tea"], "reduce": ["Very cold or very hot drinks", "Spicy/acidic foods"], "meals": {"Breakfast": "Warm porridge", "Lunch": "Soup with soft rice", "Snack": "Warm tea with honey", "Dinner": "Soft khichdi"}, "why": "Soft, warm foods are easier to swallow and less irritating to an inflamed throat."},
+    "activity": {"safe": ["Rest", "Light activity"], "avoid": ["Shouting/long talking", "Smoke"]},
+    "relief": ["Salt-water gargle", "Warm fluids", "Voice rest"],
+    "seek_care": ["High fever with severe sore throat", "Difficulty breathing or swallowing", "Drooling or muffled voice", "Symptoms beyond a week", "Recurring sore throats"]
+  },
+  "Dehydration": {
+    "follow_up": ["thirst", "dry mouth", "dark urine", "fatigue", "dizziness", "headache", "reduced urination"],
+    "immediate": ["Sip ORS, coconut water, or water with a pinch of salt and sugar", "Move to a cool place", "Sit or lie down"],
+    "home_care": ["Steady small sips over the next hours", "Avoid alcohol and excess caffeine", "Track urine colour \u2014 aim for pale yellow"],
+    "diet": {"include": ["Water through the day", "ORS, coconut water", "Watery fruits (watermelon, orange, cucumber)"], "reduce": ["Alcohol", "Excess caffeine", "Very salty processed snacks alone without fluids"], "meals": {"Breakfast": "Fruit and yogurt", "Lunch": "Rice with dal and vegetables, water", "Snack": "Watermelon or buttermilk", "Dinner": "Soup with light meal"}, "why": "Slow, steady rehydration with some salts is gentler and more effective than gulping plain water."},
+    "activity": {"safe": ["Rest until you feel steady"], "avoid": ["Workouts or heat exposure until recovered"]},
+    "relief": ["Steady fluid intake", "Cool environment", "Rest"],
+    "seek_care": ["Confusion, fainting, very fast heartbeat", "No urination for many hours", "Severe dizziness when standing", "Persistent vomiting that prevents drinking"]
+  },
+  "Anxiety Response": {
+    "follow_up": ["chest tightness", "rapid heartbeat", "restlessness", "shallow breathing", "sweating", "trembling", "racing thoughts"],
+    "immediate": ["Slow your breath: inhale 4, hold 2, exhale 6", "Place feet flat on the floor, name 5 things you can see", "Sip water", "Loosen tight clothing"],
+    "home_care": ["Short walk outdoors", "Reduce caffeine for the day", "Talk to someone you trust", "Limit news/social scrolling for a few hours"],
+    "diet": {"include": ["Regular meals", "Water", "Magnesium-rich foods (nuts, leafy greens, seeds)"], "reduce": ["Caffeine", "Alcohol", "High sugar snacks alone"], "meals": {"Breakfast": "Oats with fruit and nuts", "Lunch": "Balanced plate with protein, veg, complex carbs", "Snack": "Yogurt or fruit", "Dinner": "Light, not too late"}, "why": "Stable blood sugar and lower stimulants help reduce physical anxiety symptoms."},
+    "activity": {"safe": ["Walking", "Stretching", "Slow yoga", "Breathing exercises"], "avoid": ["Heavy stimulants", "Doom-scrolling"]},
+    "relief": ["Slow breathing", "Grounding exercises", "Movement and daylight"],
+    "seek_care": ["Chest pain that feels heavy, spreads to arm/jaw, or comes with sweating \u2014 treat as urgent", "Thoughts of harming yourself \u2014 reach out to a crisis line or trusted person now", "Anxiety disrupting daily life for weeks", "Panic attacks becoming frequent"]
+  },
+  "Insomnia Pattern": {
+    "follow_up": ["trouble sleeping", "waking at night", "tiredness during day", "irritability", "difficulty concentrating"],
+    "immediate": ["Dim lights 1 hour before bed", "Put the phone in another room", "Try a slow breathing exercise"],
+    "home_care": ["Same wake-up time daily", "No caffeine after early afternoon", "Cool, dark, quiet room", "Short morning daylight exposure"],
+    "diet": {"include": ["Light dinner 2\u20133 hours before bed", "Warm milk or herbal tea if it helps you", "Magnesium-rich foods"], "reduce": ["Caffeine in afternoon/evening", "Alcohol near bedtime", "Heavy late dinners"], "meals": {"Breakfast": "Protein-rich", "Lunch": "Balanced and not too heavy", "Snack": "Fruit/nuts in evening", "Dinner": "Light, early"}, "why": "Stable routines and lower stimulants make it easier to fall and stay asleep."},
+    "activity": {"safe": ["Daytime walks", "Morning daylight", "Gentle evening stretches"], "avoid": ["Intense workouts late at night", "Long naps in late afternoon"]},
+    "relief": ["Wind-down routine", "Cool dark room", "Consistent sleep schedule"],
+    "seek_care": ["Loud snoring with breathing pauses or daytime sleepiness", "Insomnia most nights for weeks", "Low mood or thoughts of self-harm \u2014 reach out for support", "Sleep problems affecting safety (e.g. driving)"]
+  },
+  "Lower Back Strain": {
+    "follow_up": ["lower back pain", "stiffness", "pain with movement", "muscle tightness", "pain after sitting"],
+    "immediate": ["Stop the aggravating activity", "Walk gently rather than total bed rest", "Ice 15\u201320 minutes in first 24\u201348 hours, then warmth"],
+    "home_care": ["Gentle stretches (knees-to-chest, pelvic tilt)", "Sleep with a pillow under knees (on back) or between knees (on side)", "Check chair and screen height"],
+    "diet": {"include": ["Anti-inflammatory foods (leafy greens, berries, fish if you eat it, olive oil)", "Plenty of water", "Adequate protein for muscle recovery"], "reduce": ["Excess processed/fried foods"], "meals": {"Breakfast": "Eggs/oats with fruit", "Lunch": "Balanced plate with greens and protein", "Snack": "Nuts and fruit", "Dinner": "Light, balanced"}, "why": "Good nutrition and hydration support muscle recovery; avoiding total bed rest prevents stiffness."},
+    "activity": {"safe": ["Walking", "Gentle stretching", "Slow swimming"], "avoid": ["Heavy lifting", "Long sitting without breaks", "Sudden twisting"]},
+    "relief": ["Warmth after first 48 hours", "Gentle movement", "Posture awareness"],
+    "seek_care": ["Numbness/weakness in legs", "Loss of bladder or bowel control \u2014 urgent", "Severe pain after a fall or injury", "Pain with fever or unintended weight loss", "Pain not improving after 1\u20132 weeks"]
+  },
+  "Conjunctivitis": {
+    "follow_up": ["red eyes", "eye itching", "watery eyes", "eye discharge", "gritty feeling", "swollen eyelids"],
+    "immediate": ["Wash hands frequently", "Do not rub eyes", "Use a clean tissue/cloth per eye", "Remove contact lenses"],
+    "home_care": ["Cool compress on closed eyes", "Clean lashes gently with warm water", "Avoid sharing towels/pillows"],
+    "diet": {"include": ["Water", "Vitamin A-rich foods (carrots, leafy greens)", "Omega-3 foods if you eat them"], "reduce": ["No specific food restrictions"], "meals": {"Breakfast": "Fruit and oats", "Lunch": "Greens with rice and dal", "Snack": "Carrots/fruit", "Dinner": "Light, balanced"}, "why": "General eye-friendly nutrition supports recovery; hygiene is the main lever."},
+    "activity": {"safe": ["Normal activity if you feel well"], "avoid": ["Swimming pools", "Eye make-up", "Contact lenses until clear"]},
+    "relief": ["Cool compress", "Strict hand hygiene", "Separate towels"],
+    "seek_care": ["Vision changes or strong eye pain", "Sensitivity to light", "Heavy yellow/green discharge", "Symptoms beyond a week", "Newborn with red, discharging eyes \u2014 seek care promptly"]
+  },
+  "Ear Infection (mild)": {
+    "follow_up": ["ear pain", "ear pressure", "reduced hearing", "ear fullness", "mild fever", "headache"],
+    "immediate": ["Warm cloth over the ear", "Sit upright, avoid lying flat on affected side", "Avoid pushing anything into the ear"],
+    "home_care": ["Keep the ear dry", "Yawn/swallow to equalize pressure", "Steam inhalation can help if related to a cold"],
+    "diet": {"include": ["Water", "Warm soups", "Vitamin C-rich foods"], "reduce": ["Very cold drinks if they trigger discomfort"], "meals": {"Breakfast": "Warm porridge", "Lunch": "Soup with rice", "Snack": "Herbal tea", "Dinner": "Light meal"}, "why": "Comfort foods plus hydration support general recovery; ear care is mostly about pressure and hygiene."},
+    "activity": {"safe": ["Light activity"], "avoid": ["Swimming", "Air travel if severe blockage", "Loud environments"]},
+    "relief": ["Warm compress", "Upright posture", "Dry ear care"],
+    "seek_care": ["Severe pain, high fever, or pain beyond 2\u20133 days", "Fluid or blood from the ear", "Hearing loss that does not recover", "Repeated ear infections", "Child too young to communicate clearly \u2014 seek care sooner"]
+  },
+  "Heat Exhaustion": {
+    "follow_up": ["heavy sweating", "weakness", "dizziness", "nausea", "headache", "muscle cramps", "fast pulse"],
+    "immediate": ["Move to a cool, shaded place immediately", "Loosen clothing", "Sip cool water or ORS", "Cool the body (damp cloth, fan)"],
+    "home_care": ["Rest for the day", "Avoid further heat exposure", "Continue rehydrating gradually"],
+    "diet": {"include": ["ORS, coconut water, water", "Watery fruits", "Lightly salted snacks"], "reduce": ["Alcohol", "Very heavy meals", "Sugary drinks alone"], "meals": {"Breakfast": "Fruit and yogurt", "Lunch": "Light rice with curd and salad", "Snack": "Watermelon or buttermilk", "Dinner": "Soup and light meal"}, "why": "Lost fluids and salts need to be replaced gradually; very heavy food can worsen nausea."},
+    "activity": {"safe": ["Rest in a cool place"], "avoid": ["Any further heat exposure or exercise today"]},
+    "relief": ["Cooling the body", "Steady rehydration", "Rest"],
+    "seek_care": ["Confusion, fainting, very high body temperature", "Skin hot and dry with no sweating \u2014 possible heat stroke, urgent", "Persistent vomiting", "Symptoms not improving within an hour of cooling and fluids"]
+  },
+  "Menstrual Discomfort": {
+    "follow_up": ["lower abdominal cramps", "back pain", "bloating", "fatigue", "mood changes", "headache", "breast tenderness"],
+    "immediate": ["Warm compress on lower belly or back", "Sip warm water or herbal tea", "Allow yourself to slow down"],
+    "home_care": ["Gentle stretching, child\u2019s pose", "Adequate sleep", "Comfortable clothing"],
+    "diet": {"include": ["Iron-rich foods (greens, dal, jaggery, eggs if you eat them)", "Magnesium-rich foods (nuts, dark chocolate, bananas)", "Warm fluids"], "reduce": ["Excess salt (worsens bloating)", "Excess caffeine", "Very cold drinks if they worsen cramps for you"], "meals": {"Breakfast": "Oats with banana and nuts", "Lunch": "Rice with dal, greens, and a small piece of jaggery", "Snack": "Fruit or dark chocolate", "Dinner": "Warm soup with light grain"}, "why": "Iron supports replenishment; magnesium and warmth can ease cramping for many people."},
+    "activity": {"safe": ["Walking", "Gentle yoga", "Stretching"], "avoid": ["Very intense workouts if pain is high"]},
+    "relief": ["Warmth", "Gentle movement", "Rest"],
+    "seek_care": ["Pain that prevents normal activity each cycle", "Very heavy bleeding (soaking through pads quickly)", "Bleeding between periods or after intercourse", "Sudden severe pelvic pain", "Possibility of pregnancy with pain or bleeding"]
+  }
+}

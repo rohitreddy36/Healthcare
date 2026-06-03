@@ -1,0 +1,58 @@
+{% extends "base.html" %}
+{% block title %}Documents — Caretrack{% endblock %}
+{% block content %}
+<section class="page-head">
+  <p class="eyebrow">Document analyzer</p>
+  <h1>Upload a prescription, report or scan</h1>
+  <p class="lede">We'll extract highlights — medicines mentioned, measurements, and useful questions to discuss with your clinician.</p>
+</section>
+
+<section class="panel">
+  <form id="doc-form" class="doc-form">
+    <label class="dropzone" for="doc-file">
+      <span class="dz-icon">⬆</span>
+      <span class="dz-text">
+        <strong>Click to choose a file</strong>
+        <small>PDF, PNG, JPG, WEBP or TXT — up to 16 MB</small>
+      </span>
+      <input id="doc-file" type="file" name="file" accept=".pdf,.png,.jpg,.jpeg,.webp,.txt" hidden />
+    </label>
+    <p id="doc-filename" class="muted small"></p>
+    <div class="row">
+      <button class="btn primary" type="submit" id="doc-submit" disabled>Analyze document</button>
+    </div>
+  </form>
+  <div id="doc-error" class="error" hidden></div>
+</section>
+
+<section id="doc-results" class="panel" hidden>
+  <p id="doc-summary" class="lede"></p>
+
+  <article class="guidance-card section-immediate">
+    <h2><span class="dot"></span>Medicines mentioned</h2>
+    <ul id="doc-meds"></ul>
+  </article>
+
+  <article class="guidance-card section-home">
+    <h2><span class="dot"></span>Measurements found</h2>
+    <table class="measure-table">
+      <thead><tr><th>Name</th><th>Value</th><th>Unit</th></tr></thead>
+      <tbody id="doc-measures"></tbody>
+    </table>
+  </article>
+
+  <article class="guidance-card section-seek">
+    <h2><span class="dot"></span>Good questions to ask your clinician</h2>
+    <ul id="doc-questions"></ul>
+  </article>
+
+  <details class="raw">
+    <summary>Show extracted text (first 1,200 characters)</summary>
+    <pre id="doc-raw"></pre>
+  </details>
+</section>
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/document.js') }}"></script>
+{% endblock %}

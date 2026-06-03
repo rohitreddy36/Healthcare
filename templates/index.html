@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+{% block title %}Caretrack Advisory — Calm health guidance{% endblock %}
+{% block content %}
+<section class="hero">
+  <p class="eyebrow">A calm space for everyday health questions</p>
+  <h1>Understand symptoms.<br/>Take sensible steps.<br/>Know when to seek care.</h1>
+  <p class="lede">
+    Caretrack helps you think clearly about how you're feeling — with practical self-care
+    first, and possibilities discussed only at the end. It's a guide, not a diagnosis.
+  </p>
+
+  <div class="card-grid">
+    <a class="action-card" href="{{ url_for('symptoms_page') }}">
+      <div class="action-icon">◐</div>
+      <h3>Enter symptoms</h3>
+      <p>Describe how you feel, refine with a few quick questions, and get a calm self-care plan.</p>
+    </a>
+    <a class="action-card" href="{{ url_for('chat_page') }}">
+      <div class="action-icon">◍</div>
+      <h3>Ask a health question</h3>
+      <p>“Can I exercise today?” “What helps with a cough?” Get thoughtful, contextual answers.</p>
+    </a>
+    <a class="action-card" href="{{ url_for('document_page') }}">
+      <div class="action-icon">◫</div>
+      <h3>Upload a document</h3>
+      <p>Prescription, lab report or scan — extract highlights and questions to discuss with your clinician.</p>
+    </a>
+  </div>
+</section>
+
+<section class="reassure">
+  <div class="reassure-item"><strong>Guidance first.</strong> Practical self-care, food, rest and recovery before anything else.</div>
+  <div class="reassure-item"><strong>No diagnoses.</strong> Possibilities are shown only at the end, with clear humility.</div>
+  <div class="reassure-item"><strong>Private by default.</strong> Runs locally on your machine; your data stays with you.</div>
+</section>
+{% endblock %}

@@ -1,0 +1,521 @@
+symptoms_text,condition
+"sore throat, nasal congestion, mild cough, sneezing, runny nose",Common Cold
+"sneezing, runny nose, mild cough",Common Cold
+"nasal congestion, mild cough, low fever, runny nose, sneezing, sore throat",Common Cold
+"low fever, mild cough, runny nose, fatigue, sneezing",Common Cold
+"sneezing, sore throat, nasal congestion, runny nose, mild cough",Common Cold
+"nasal congestion, sore throat, runny nose, low fever",Common Cold
+"sneezing, mild cough, runny nose, mild headache, nasal congestion, low fever, sore throat",Common Cold
+"runny nose, fatigue, nasal congestion, sore throat, mild cough",Common Cold
+"sneezing, mild headache, nasal congestion, mild cough, runny nose, fatigue, sore throat",Common Cold
+"mild cough, watery eyes, sneezing, nasal congestion, sore throat, low fever, post nasal drip, runny nose",Common Cold
+"watery eyes, fatigue, sneezing, nasal congestion, runny nose, sore throat, mild cough, post nasal drip",Common Cold
+"runny nose, sore throat, post nasal drip, mild cough, mild headache, nasal congestion, sneezing",Common Cold
+"nasal congestion, sneezing, mild cough, runny nose",Common Cold
+"sneezing, mild cough, runny nose, watery eyes, post nasal drip, mild headache",Common Cold
+"mild cough, runny nose, mild headache, nasal congestion, post nasal drip, sneezing, sore throat",Common Cold
+"mild cough, sneezing, runny nose",Common Cold
+"nasal congestion, post nasal drip, runny nose, sore throat",Common Cold
+"sneezing, sore throat, runny nose, watery eyes, mild headache, low fever",Common Cold
+"nasal congestion, sneezing, runny nose, mild cough, sore throat",Common Cold
+"nasal congestion, mild headache, mild cough, post nasal drip, sneezing, low fever",Common Cold
+"mild cough, sneezing, watery eyes, sore throat",Common Cold
+"sore throat, sneezing, runny nose, watery eyes, fatigue, mild headache",Common Cold
+"mild cough, low fever, nasal congestion, sneezing, runny nose",Common Cold
+"runny nose, nasal congestion, sneezing",Common Cold
+"runny nose, nasal congestion, sneezing, mild cough",Common Cold
+"runny nose, sneezing, nasal congestion, sore throat, mild cough",Common Cold
+"headache, dry cough, chills, fatigue, body pain, runny nose",Seasonal Flu
+"sweating, runny nose, fatigue, headache, loss of appetite, dry cough, fever",Seasonal Flu
+"sweating, fever, dry cough, headache, fatigue, chills",Seasonal Flu
+"chills, loss of appetite, headache, body pain, dry cough",Seasonal Flu
+"fever, dry cough, headache, fatigue, chills",Seasonal Flu
+"runny nose, loss of appetite, dry cough, fatigue, sore throat, fever, headache",Seasonal Flu
+"fever, chills, sore throat, headache, runny nose, dry cough",Seasonal Flu
+"fever, body pain, loss of appetite, fatigue, headache",Seasonal Flu
+"headache, chills, fatigue, fever, body pain, dry cough",Seasonal Flu
+"chills, sweating, fatigue, headache, body pain, dry cough, fever",Seasonal Flu
+"chills, headache, body pain, fatigue, fever, loss of appetite",Seasonal Flu
+"dry cough, fever, loss of appetite, fatigue, chills, headache",Seasonal Flu
+"body pain, fever, dry cough, chills, headache, fatigue",Seasonal Flu
+"fever, dry cough, chills, weakness, body pain, loss of appetite, headache, runny nose, fatigue",Seasonal Flu
+"fever, dry cough, chills, fatigue, body pain, headache",Seasonal Flu
+"fever, fatigue, headache, sweating, loss of appetite, body pain, runny nose",Seasonal Flu
+"body pain, dry cough, chills, fever, fatigue, headache",Seasonal Flu
+"fatigue, body pain, weakness, runny nose, headache, dry cough, chills",Seasonal Flu
+"fatigue, headache, dry cough, chills, body pain, loss of appetite, fever",Seasonal Flu
+"headache, body pain, runny nose, dry cough, sweating, fever, weakness",Seasonal Flu
+"body pain, headache, fatigue, fever, dry cough",Seasonal Flu
+"headache, chills, body pain, fatigue, fever, loss of appetite",Seasonal Flu
+"chills, fever, body pain, fatigue, headache, dry cough",Seasonal Flu
+"chills, weakness, dry cough, body pain, fatigue, headache",Seasonal Flu
+"fatigue, headache, runny nose, fever, chills, dry cough",Seasonal Flu
+"fever, body pain, chills, fatigue, headache, dry cough",Seasonal Flu
+"nausea, sensitivity to light, one sided head pain",Migraine
+"sensitivity to light, one sided head pain, nausea, throbbing headache",Migraine
+"nausea, throbbing headache, vomiting, one sided head pain",Migraine
+"throbbing headache, one sided head pain, sensitivity to light, nausea",Migraine
+"fatigue, one sided head pain, dizziness, throbbing headache, sensitivity to sound",Migraine
+"sensitivity to sound, sensitivity to light, blurred vision, throbbing headache, nausea, one sided head pain",Migraine
+"nausea, throbbing headache, one sided head pain, blurred vision, fatigue, vomiting, sensitivity to light",Migraine
+"throbbing headache, sensitivity to light, nausea, one sided head pain",Migraine
+"one sided head pain, nausea, fatigue, sensitivity to sound, throbbing headache, sensitivity to light, blurred vision",Migraine
+"sensitivity to sound, dizziness, nausea, one sided head pain, sensitivity to light",Migraine
+"sensitivity to light, throbbing headache, nausea",Migraine
+"sensitivity to sound, blurred vision, throbbing headache, sensitivity to light, one sided head pain",Migraine
+"nausea, throbbing headache, sensitivity to light",Migraine
+"blurred vision, fatigue, dizziness, nausea, sensitivity to light, throbbing headache, one sided head pain",Migraine
+"sensitivity to sound, blurred vision, dizziness, nausea, throbbing headache, one sided head pain",Migraine
+"sensitivity to light, one sided head pain, dizziness, nausea, throbbing headache",Migraine
+"nausea, throbbing headache, one sided head pain, sensitivity to light",Migraine
+"sensitivity to light, throbbing headache",Migraine
+"one sided head pain, dizziness, fatigue, throbbing headache, nausea, sensitivity to sound",Migraine
+"throbbing headache, sensitivity to light, nausea",Migraine
+"sensitivity to light, one sided head pain",Migraine
+"one sided head pain, nausea, sensitivity to light",Migraine
+"throbbing headache, dizziness, fatigue, sensitivity to sound, one sided head pain, nausea",Migraine
+"sensitivity to light, one sided head pain, throbbing headache, blurred vision, nausea, sensitivity to sound",Migraine
+"nausea, sensitivity to light, sensitivity to sound, throbbing headache, blurred vision, dizziness",Migraine
+"throbbing headache, sensitivity to light, nausea, one sided head pain",Migraine
+"neck stiffness, headache, shoulder tightness, tight band feeling",Tension Headache
+"shoulder tightness, tight band feeling, neck stiffness, headache",Tension Headache
+"neck stiffness, trouble concentrating, tight band feeling, shoulder tightness, mild nausea, eye strain, headache",Tension Headache
+"neck stiffness, headache, shoulder tightness",Tension Headache
+"shoulder tightness, neck stiffness, mild nausea",Tension Headache
+"tight band feeling, trouble concentrating, shoulder tightness, headache, fatigue, eye strain",Tension Headache
+"tight band feeling, headache, neck stiffness, mild nausea, eye strain",Tension Headache
+"shoulder tightness, eye strain, neck stiffness, fatigue, tight band feeling, headache, mild nausea",Tension Headache
+"fatigue, tight band feeling, headache, eye strain, neck stiffness, shoulder tightness, trouble concentrating",Tension Headache
+"trouble concentrating, neck stiffness, shoulder tightness",Tension Headache
+"shoulder tightness, headache, neck stiffness, mild nausea, eye strain",Tension Headache
+"tight band feeling, neck stiffness, shoulder tightness, headache",Tension Headache
+"tight band feeling, neck stiffness, headache, shoulder tightness",Tension Headache
+"mild nausea, headache, neck stiffness, tight band feeling, trouble concentrating",Tension Headache
+"eye strain, tight band feeling, shoulder tightness, fatigue, trouble concentrating",Tension Headache
+"tight band feeling, headache, eye strain, mild nausea, shoulder tightness",Tension Headache
+"tight band feeling, shoulder tightness, eye strain, neck stiffness, fatigue",Tension Headache
+"tight band feeling, fatigue, neck stiffness, shoulder tightness, headache, mild nausea",Tension Headache
+"shoulder tightness, trouble concentrating, neck stiffness, headache, mild nausea, tight band feeling",Tension Headache
+"tight band feeling, eye strain, neck stiffness, shoulder tightness, fatigue, headache",Tension Headache
+"tight band feeling, mild nausea, shoulder tightness, fatigue",Tension Headache
+"fatigue, eye strain, headache, neck stiffness, trouble concentrating",Tension Headache
+"neck stiffness, eye strain, headache, tight band feeling, trouble concentrating, shoulder tightness",Tension Headache
+"neck stiffness, tight band feeling, headache, shoulder tightness",Tension Headache
+"shoulder tightness, fatigue, eye strain, headache",Tension Headache
+"headache, tight band feeling, neck stiffness, shoulder tightness",Tension Headache
+"nausea, bloating, heartburn, chest burning, cough at night, stomach discomfort, burping",Acid Reflux
+"sour taste, throat irritation, heartburn, burping, nausea",Acid Reflux
+"stomach discomfort, burping, chest burning, heartburn",Acid Reflux
+"nausea, stomach discomfort, heartburn, chest burning",Acid Reflux
+"heartburn, burping, throat irritation, chest burning, sour taste",Acid Reflux
+"sour taste, burping, chest burning, stomach discomfort, nausea, bloating, heartburn",Acid Reflux
+"sour taste, chest burning, stomach discomfort, burping, heartburn",Acid Reflux
+"cough at night, sour taste, chest burning, bloating, heartburn, burping, throat irritation",Acid Reflux
+"burping, heartburn, cough at night, bloating, stomach discomfort, sour taste",Acid Reflux
+"sour taste, chest burning, throat irritation, nausea, heartburn, burping, cough at night",Acid Reflux
+"chest burning, sour taste, heartburn, stomach discomfort",Acid Reflux
+"chest burning, sour taste, burping, heartburn, throat irritation, nausea",Acid Reflux
+"heartburn, sour taste, stomach discomfort",Acid Reflux
+"stomach discomfort, sour taste, burping, heartburn",Acid Reflux
+"chest burning, burping, stomach discomfort, throat irritation, heartburn, bloating",Acid Reflux
+"sour taste, heartburn, chest burning, burping, bloating, nausea, cough at night",Acid Reflux
+"heartburn, sour taste, chest burning",Acid Reflux
+"burping, sour taste, throat irritation, stomach discomfort, nausea, cough at night, heartburn",Acid Reflux
+"heartburn, cough at night, burping, stomach discomfort",Acid Reflux
+"sour taste, bloating, burping, throat irritation, chest burning, heartburn",Acid Reflux
+"heartburn, burping, stomach discomfort, cough at night, bloating, throat irritation",Acid Reflux
+"burping, heartburn, chest burning, stomach discomfort",Acid Reflux
+"throat irritation, chest burning, heartburn, nausea, burping, bloating",Acid Reflux
+"heartburn, stomach discomfort, sour taste",Acid Reflux
+"sour taste, chest burning, heartburn, throat irritation, nausea, stomach discomfort",Acid Reflux
+"heartburn, chest burning, sour taste, burping, stomach discomfort",Acid Reflux
+"belching, nausea, indigestion, loss of appetite, feeling full quickly, bloating",Gastritis
+"stomach pain, loss of appetite, belching, bloating, burning stomach, indigestion, nausea",Gastritis
+"stomach pain, feeling full quickly, nausea, belching, burning stomach, vomiting, bloating, loss of appetite",Gastritis
+"loss of appetite, indigestion, bloating, nausea",Gastritis
+"belching, nausea, stomach pain, bloating, burning stomach, indigestion, vomiting",Gastritis
+"burning stomach, loss of appetite, bloating, nausea",Gastritis
+"belching, stomach pain, indigestion, burning stomach, feeling full quickly, bloating, nausea",Gastritis
+"nausea, bloating, stomach pain, feeling full quickly, burning stomach",Gastritis
+"burning stomach, stomach pain, loss of appetite, bloating, nausea, indigestion",Gastritis
+"loss of appetite, indigestion, stomach pain, nausea, burning stomach, bloating",Gastritis
+"bloating, belching, indigestion, stomach pain, nausea, loss of appetite",Gastritis
+"loss of appetite, nausea, burning stomach, stomach pain, bloating",Gastritis
+"burning stomach, indigestion, feeling full quickly, nausea, vomiting, stomach pain",Gastritis
+"nausea, stomach pain, vomiting, indigestion, bloating",Gastritis
+"burning stomach, nausea, loss of appetite, indigestion, belching, bloating, vomiting, stomach pain",Gastritis
+"vomiting, bloating, stomach pain, loss of appetite, indigestion, belching",Gastritis
+"burning stomach, feeling full quickly, nausea, vomiting, stomach pain, bloating, indigestion",Gastritis
+"vomiting, indigestion, belching, nausea, bloating, loss of appetite",Gastritis
+"loss of appetite, bloating, nausea",Gastritis
+"vomiting, bloating, nausea, belching, feeling full quickly, stomach pain, burning stomach, loss of appetite",Gastritis
+"stomach pain, burning stomach, nausea, bloating",Gastritis
+"nausea, bloating, belching, loss of appetite, feeling full quickly, indigestion, burning stomach",Gastritis
+"vomiting, feeling full quickly, burning stomach, indigestion, nausea, bloating",Gastritis
+"bloating, indigestion, loss of appetite, nausea, belching, burning stomach, feeling full quickly, stomach pain",Gastritis
+"stomach pain, loss of appetite, indigestion, bloating",Gastritis
+"stomach pain, burning stomach, nausea, loss of appetite, bloating",Gastritis
+"headache, dehydration, stomach cramps, vomiting, body ache, fever, nausea",Food Poisoning
+"body ache, vomiting, diarrhea, stomach cramps, fever, dehydration",Food Poisoning
+"vomiting, dehydration, nausea, diarrhea, fever, weakness, stomach cramps, loss of appetite",Food Poisoning
+"diarrhea, dehydration, fever, nausea, headache, stomach cramps, vomiting",Food Poisoning
+"stomach cramps, nausea, diarrhea, weakness, headache, vomiting",Food Poisoning
+"diarrhea, loss of appetite, vomiting, headache, nausea",Food Poisoning
+"vomiting, stomach cramps, fever, diarrhea, nausea",Food Poisoning
+"headache, diarrhea, vomiting, stomach cramps, weakness",Food Poisoning
+"vomiting, fever, weakness, nausea, loss of appetite",Food Poisoning
+"headache, vomiting, body ache, nausea, fever, stomach cramps, diarrhea, dehydration",Food Poisoning
+"loss of appetite, nausea, headache, diarrhea, vomiting, fever, body ache",Food Poisoning
+"diarrhea, dehydration, stomach cramps, nausea, vomiting",Food Poisoning
+"body ache, diarrhea, fever, nausea, loss of appetite, stomach cramps, dehydration",Food Poisoning
+"weakness, nausea, headache, dehydration, vomiting, fever",Food Poisoning
+"vomiting, diarrhea, nausea, fever",Food Poisoning
+"vomiting, diarrhea, nausea, weakness, headache, loss of appetite",Food Poisoning
+"vomiting, stomach cramps, diarrhea, fever, nausea",Food Poisoning
+"fever, nausea, stomach cramps, body ache, headache, diarrhea, vomiting, loss of appetite",Food Poisoning
+"loss of appetite, stomach cramps, fever, headache, nausea, body ache",Food Poisoning
+"fever, nausea, stomach cramps, vomiting",Food Poisoning
+"stomach cramps, diarrhea, vomiting, fever, nausea",Food Poisoning
+"diarrhea, stomach cramps, nausea",Food Poisoning
+"nausea, loss of appetite, vomiting, stomach cramps, diarrhea, fever",Food Poisoning
+"stomach cramps, headache, weakness, diarrhea, body ache, vomiting, nausea, fever",Food Poisoning
+"headache, diarrhea, stomach cramps, fever, vomiting, nausea",Food Poisoning
+"vomiting, diarrhea, stomach cramps, nausea, fever",Food Poisoning
+"fever, weakness, loss of appetite, headache, sore throat",Viral Fever
+"loss of appetite, headache, fatigue, weakness",Viral Fever
+"body pain, weakness, fatigue",Viral Fever
+"fever, weakness, loss of appetite, sore throat, chills, headache",Viral Fever
+"headache, mild cough, weakness, sore throat, fatigue, fever",Viral Fever
+"body pain, headache, fever, weakness, mild cough",Viral Fever
+"sore throat, mild cough, body pain, headache, fatigue, fever, loss of appetite",Viral Fever
+"headache, fatigue, sore throat, body pain, weakness",Viral Fever
+"fever, body pain, weakness, chills, joint pain, fatigue",Viral Fever
+"loss of appetite, body pain, joint pain, weakness, headache, fever",Viral Fever
+"weakness, body pain, joint pain, fatigue, fever, headache, chills",Viral Fever
+"fever, fatigue, weakness, sore throat, body pain, headache",Viral Fever
+"headache, weakness, body pain, fatigue, fever, chills",Viral Fever
+"loss of appetite, sore throat, headache, body pain, fatigue, mild cough",Viral Fever
+"fever, fatigue, joint pain, headache",Viral Fever
+"fever, body pain, fatigue, weakness, headache",Viral Fever
+"mild cough, fever, chills, fatigue, headache, body pain, loss of appetite",Viral Fever
+"fever, headache, body pain, mild cough, weakness, fatigue",Viral Fever
+"headache, fever, joint pain, weakness, body pain, sore throat",Viral Fever
+"fever, headache, fatigue",Viral Fever
+"body pain, fatigue, weakness, fever, mild cough, loss of appetite, sore throat",Viral Fever
+"mild cough, loss of appetite, headache, fatigue, body pain",Viral Fever
+"joint pain, headache, fever, mild cough, sore throat, weakness, body pain, fatigue",Viral Fever
+"weakness, headache, body pain, fever, joint pain",Viral Fever
+"body pain, fatigue, weakness, fever, sore throat",Viral Fever
+"fever, body pain, weakness, headache, fatigue",Viral Fever
+"runny nose, itchy nose, sneezing, watery eyes",Allergic Rhinitis
+"watery eyes, runny nose, itchy nose, sneezing",Allergic Rhinitis
+"watery eyes, itchy eyes, runny nose, itchy nose, cough",Allergic Rhinitis
+"nasal congestion, throat itch, post nasal drip, sneezing, itchy eyes, itchy nose, runny nose",Allergic Rhinitis
+"nasal congestion, watery eyes, post nasal drip, itchy eyes, itchy nose",Allergic Rhinitis
+"cough, itchy nose, runny nose, itchy eyes, watery eyes, nasal congestion",Allergic Rhinitis
+"sneezing, watery eyes, itchy eyes",Allergic Rhinitis
+"throat itch, watery eyes, itchy nose, sneezing, post nasal drip, nasal congestion",Allergic Rhinitis
+"nasal congestion, runny nose, throat itch, watery eyes, itchy nose, post nasal drip, sneezing, itchy eyes",Allergic Rhinitis
+"sneezing, throat itch, watery eyes, runny nose, itchy nose, itchy eyes",Allergic Rhinitis
+"itchy nose, runny nose, itchy eyes, watery eyes, nasal congestion, sneezing",Allergic Rhinitis
+"itchy nose, watery eyes, sneezing",Allergic Rhinitis
+"itchy nose, sneezing, runny nose, watery eyes, itchy eyes",Allergic Rhinitis
+"sneezing, watery eyes, runny nose, itchy nose, itchy eyes",Allergic Rhinitis
+"itchy eyes, itchy nose, sneezing, runny nose, watery eyes, post nasal drip",Allergic Rhinitis
+"throat itch, itchy nose, runny nose, itchy eyes, sneezing",Allergic Rhinitis
+"itchy nose, itchy eyes, watery eyes, post nasal drip, throat itch",Allergic Rhinitis
+"watery eyes, sneezing, runny nose",Allergic Rhinitis
+"cough, sneezing, itchy eyes, throat itch, post nasal drip, watery eyes, runny nose, itchy nose",Allergic Rhinitis
+"throat itch, nasal congestion, itchy eyes, watery eyes, sneezing, post nasal drip, itchy nose, runny nose",Allergic Rhinitis
+"sneezing, itchy nose, watery eyes, cough, nasal congestion, throat itch, runny nose, itchy eyes",Allergic Rhinitis
+"sneezing, cough, nasal congestion, itchy nose, runny nose, itchy eyes",Allergic Rhinitis
+"runny nose, sneezing, throat itch, post nasal drip, watery eyes, itchy eyes, itchy nose, nasal congestion",Allergic Rhinitis
+"watery eyes, runny nose, itchy nose, nasal congestion, itchy eyes, sneezing",Allergic Rhinitis
+"nasal congestion, itchy nose, runny nose, post nasal drip, itchy eyes, cough, watery eyes, sneezing",Allergic Rhinitis
+"sneezing, itchy nose, runny nose, itchy eyes, watery eyes",Allergic Rhinitis
+"thick nasal discharge, nasal congestion, fatigue, headache, reduced smell, fever",Sinusitis
+"facial pain, headache, thick nasal discharge, cough, ear pressure, nasal congestion",Sinusitis
+"thick nasal discharge, headache, facial pain, nasal congestion, fatigue",Sinusitis
+"nasal congestion, facial pain, thick nasal discharge",Sinusitis
+"ear pressure, nasal congestion, thick nasal discharge, fatigue, facial pain",Sinusitis
+"headache, fever, nasal congestion, reduced smell, facial pain, thick nasal discharge, fatigue",Sinusitis
+"nasal congestion, fever, thick nasal discharge, headache, facial pain",Sinusitis
+"thick nasal discharge, nasal congestion, headache",Sinusitis
+"thick nasal discharge, nasal congestion, fatigue, facial pain, headache",Sinusitis
+"thick nasal discharge, headache, nasal congestion",Sinusitis
+"fatigue, nasal congestion, cough, headache, facial pain, ear pressure, thick nasal discharge",Sinusitis
+"facial pain, headache, nasal congestion",Sinusitis
+"ear pressure, headache, facial pain, thick nasal discharge, nasal congestion",Sinusitis
+"facial pain, cough, nasal congestion, headache, thick nasal discharge",Sinusitis
+"nasal congestion, thick nasal discharge, headache, ear pressure",Sinusitis
+"fever, thick nasal discharge, facial pain, headache",Sinusitis
+"headache, ear pressure, fatigue, nasal congestion",Sinusitis
+"thick nasal discharge, fever, nasal congestion, facial pain, fatigue",Sinusitis
+"thick nasal discharge, nasal congestion, headache",Sinusitis
+"nasal congestion, thick nasal discharge, fatigue",Sinusitis
+"nasal congestion, reduced smell, headache, thick nasal discharge, cough, fever, facial pain",Sinusitis
+"reduced smell, nasal congestion, facial pain, cough, headache",Sinusitis
+"headache, nasal congestion, thick nasal discharge, fever, facial pain, cough",Sinusitis
+"headache, nasal congestion, thick nasal discharge, facial pain",Sinusitis
+"headache, thick nasal discharge, nasal congestion, facial pain",Sinusitis
+"facial pain, nasal congestion, thick nasal discharge, headache",Sinusitis
+"mucus production, wheezing, sore throat, fatigue, shortness of breath",Bronchitis
+"fatigue, mucus production, persistent cough",Bronchitis
+"shortness of breath, fatigue, mild fever, persistent cough, sore throat",Bronchitis
+"mild fever, chest discomfort, fatigue, persistent cough, mucus production, wheezing",Bronchitis
+"chest discomfort, persistent cough, mucus production, fatigue",Bronchitis
+"sore throat, mucus production, shortness of breath, mild fever, fatigue, persistent cough, chest discomfort",Bronchitis
+"sore throat, chest discomfort, wheezing, mucus production",Bronchitis
+"mucus production, fatigue",Bronchitis
+"chest discomfort, persistent cough, mild fever, fatigue, mucus production",Bronchitis
+"mild fever, chest discomfort, shortness of breath, fatigue, sore throat, persistent cough",Bronchitis
+"persistent cough, sore throat, shortness of breath, fatigue, chest discomfort, mucus production",Bronchitis
+"persistent cough, shortness of breath, mild fever, wheezing, chest discomfort",Bronchitis
+"chest discomfort, mild fever, persistent cough, fatigue",Bronchitis
+"fatigue, chest discomfort",Bronchitis
+"mild fever, persistent cough, sore throat, chest discomfort, wheezing, fatigue, mucus production",Bronchitis
+"fatigue, chest discomfort, mucus production",Bronchitis
+"mild fever, persistent cough, mucus production",Bronchitis
+"persistent cough, chest discomfort, mild fever, fatigue",Bronchitis
+"fatigue, mucus production, mild fever, sore throat, chest discomfort, persistent cough",Bronchitis
+"chest discomfort, mucus production, fatigue",Bronchitis
+"mild fever, mucus production, fatigue, chest discomfort, persistent cough",Bronchitis
+"fatigue, mucus production",Bronchitis
+"sore throat, chest discomfort, persistent cough",Bronchitis
+"mucus production, mild fever, shortness of breath, wheezing, chest discomfort",Bronchitis
+"chest discomfort, fatigue, persistent cough, mucus production",Bronchitis
+"persistent cough, mucus production, chest discomfort, fatigue",Bronchitis
+"pain while swallowing, headache, sore throat, swollen glands, cough, mild fever, throat redness",Pharyngitis
+"sore throat, mild fever",Pharyngitis
+"sore throat, mild fever, throat redness, swollen glands, cough, pain while swallowing",Pharyngitis
+"swollen glands, sore throat, throat redness",Pharyngitis
+"sore throat, cough, throat redness, hoarseness, mild fever, pain while swallowing",Pharyngitis
+"throat redness, cough, pain while swallowing, headache",Pharyngitis
+"swollen glands, throat redness, sore throat, mild fever",Pharyngitis
+"pain while swallowing, swollen glands, throat redness, hoarseness, cough, sore throat",Pharyngitis
+"mild fever, swollen glands, cough, sore throat",Pharyngitis
+"pain while swallowing, swollen glands, sore throat, throat redness, headache, cough",Pharyngitis
+"mild fever, swollen glands, sore throat",Pharyngitis
+"mild fever, swollen glands, cough, hoarseness, throat redness",Pharyngitis
+"mild fever, pain while swallowing, headache, hoarseness, throat redness, swollen glands, sore throat",Pharyngitis
+"headache, cough, sore throat, pain while swallowing, mild fever, hoarseness",Pharyngitis
+"swollen glands, throat redness, mild fever, hoarseness, pain while swallowing, sore throat",Pharyngitis
+"mild fever, pain while swallowing, throat redness, sore throat",Pharyngitis
+"hoarseness, swollen glands, sore throat, pain while swallowing, mild fever",Pharyngitis
+"throat redness, sore throat, mild fever, pain while swallowing, cough",Pharyngitis
+"cough, sore throat, mild fever, pain while swallowing",Pharyngitis
+"mild fever, throat redness, sore throat, headache, pain while swallowing",Pharyngitis
+"pain while swallowing, mild fever, sore throat, throat redness, cough",Pharyngitis
+"pain while swallowing, sore throat, hoarseness, mild fever, throat redness",Pharyngitis
+"hoarseness, pain while swallowing, sore throat, throat redness, mild fever, swollen glands, headache",Pharyngitis
+"pain while swallowing, cough, mild fever",Pharyngitis
+"throat redness, mild fever, pain while swallowing, sore throat",Pharyngitis
+"sore throat, pain while swallowing, throat redness, mild fever",Pharyngitis
+"dry mouth, thirst, fatigue, dark urine, dizziness",Dehydration
+"dizziness, weakness, thirst, dark urine, headache, fatigue, dry mouth",Dehydration
+"dizziness, light headedness, headache, thirst, dry mouth, weakness, fatigue, dark urine",Dehydration
+"fatigue, dry mouth, dizziness, light headedness, thirst, headache",Dehydration
+"dark urine, dizziness, dry mouth, thirst, fatigue",Dehydration
+"weakness, dark urine, fatigue, reduced urination, headache, dizziness",Dehydration
+"dry mouth, thirst, dark urine",Dehydration
+"dry mouth, weakness, headache, dizziness, reduced urination, dark urine, fatigue, thirst",Dehydration
+"weakness, headache, dark urine, reduced urination, dizziness, dry mouth",Dehydration
+"thirst, dizziness, light headedness, headache, fatigue",Dehydration
+"thirst, dizziness, fatigue, dark urine, dry mouth",Dehydration
+"fatigue, thirst, dizziness, dark urine, dry mouth",Dehydration
+"weakness, light headedness, fatigue, reduced urination, thirst, dizziness",Dehydration
+"headache, thirst, dry mouth, dark urine, light headedness, dizziness, fatigue",Dehydration
+"light headedness, headache, fatigue, dizziness, dry mouth, dark urine",Dehydration
+"reduced urination, light headedness, dry mouth, weakness, thirst, dark urine",Dehydration
+"dry mouth, dark urine, dizziness, fatigue",Dehydration
+"fatigue, dizziness, dry mouth, thirst, dark urine",Dehydration
+"headache, thirst, dizziness, light headedness, fatigue",Dehydration
+"dark urine, thirst, fatigue, reduced urination, light headedness, weakness",Dehydration
+"thirst, dry mouth, dark urine, dizziness, fatigue",Dehydration
+"fatigue, dark urine, dry mouth, thirst",Dehydration
+"dark urine, light headedness, fatigue, dry mouth",Dehydration
+"dry mouth, reduced urination, thirst, dizziness, fatigue",Dehydration
+"dark urine, dry mouth, fatigue, light headedness, dizziness, headache",Dehydration
+"thirst, dry mouth, dark urine, fatigue, dizziness",Dehydration
+"restlessness, shallow breathing, rapid heartbeat",Anxiety Response
+"shallow breathing, rapid heartbeat, racing thoughts, chest tightness, restlessness, trouble sleeping",Anxiety Response
+"trembling, restlessness, chest tightness, shallow breathing, rapid heartbeat, trouble sleeping, sweating",Anxiety Response
+"racing thoughts, trouble sleeping, nausea, rapid heartbeat, shallow breathing, chest tightness, restlessness",Anxiety Response
+"chest tightness, shallow breathing, restlessness, trembling, trouble sleeping, rapid heartbeat",Anxiety Response
+"restlessness, shallow breathing, chest tightness",Anxiety Response
+"restlessness, rapid heartbeat, chest tightness, shallow breathing",Anxiety Response
+"restlessness, shallow breathing, nausea, trouble sleeping",Anxiety Response
+"trembling, nausea, shallow breathing, trouble sleeping, restlessness",Anxiety Response
+"sweating, shallow breathing, rapid heartbeat",Anxiety Response
+"sweating, chest tightness, trembling, shallow breathing, restlessness, racing thoughts, rapid heartbeat",Anxiety Response
+"rapid heartbeat, chest tightness",Anxiety Response
+"restlessness, rapid heartbeat, nausea, chest tightness",Anxiety Response
+"trouble sleeping, chest tightness, restlessness, trembling, nausea, rapid heartbeat",Anxiety Response
+"restlessness, rapid heartbeat, sweating",Anxiety Response
+"rapid heartbeat, sweating, trembling, chest tightness",Anxiety Response
+"shallow breathing, chest tightness, restlessness, rapid heartbeat",Anxiety Response
+"restlessness, sweating, trembling, chest tightness, shallow breathing, rapid heartbeat",Anxiety Response
+"shallow breathing, rapid heartbeat, chest tightness",Anxiety Response
+"restlessness, nausea, shallow breathing",Anxiety Response
+"rapid heartbeat, chest tightness, restlessness, nausea",Anxiety Response
+"chest tightness, shallow breathing",Anxiety Response
+"restlessness, chest tightness",Anxiety Response
+"rapid heartbeat, restlessness, trouble sleeping, shallow breathing",Anxiety Response
+"shallow breathing, trembling, trouble sleeping, restlessness",Anxiety Response
+"chest tightness, rapid heartbeat, restlessness, shallow breathing",Anxiety Response
+"waking at night, low energy, irritability",Insomnia Pattern
+"tiredness during day, trouble sleeping, waking at night, irritability",Insomnia Pattern
+"headache, low energy, trouble sleeping, difficulty concentrating, irritability, waking at night",Insomnia Pattern
+"irritability, difficulty concentrating, tiredness during day, low energy, waking at night, headache, trouble sleeping",Insomnia Pattern
+"trouble sleeping, tiredness during day, low energy, mood changes",Insomnia Pattern
+"waking at night, tiredness during day, mood changes, irritability",Insomnia Pattern
+"difficulty concentrating, waking at night, mood changes, trouble sleeping, low energy, irritability, tiredness during day",Insomnia Pattern
+"headache, tiredness during day, waking at night, trouble sleeping",Insomnia Pattern
+"trouble sleeping, tiredness during day, irritability",Insomnia Pattern
+"irritability, trouble sleeping, waking at night",Insomnia Pattern
+"waking at night, headache, tiredness during day, irritability, trouble sleeping, low energy, mood changes",Insomnia Pattern
+"tiredness during day, waking at night, irritability, low energy, trouble sleeping",Insomnia Pattern
+"mood changes, trouble sleeping, low energy, waking at night, difficulty concentrating",Insomnia Pattern
+"irritability, trouble sleeping, tiredness during day, waking at night, headache, mood changes",Insomnia Pattern
+"trouble sleeping, irritability, waking at night, tiredness during day",Insomnia Pattern
+"tiredness during day, difficulty concentrating, irritability, mood changes, headache",Insomnia Pattern
+"low energy, tiredness during day, waking at night, irritability",Insomnia Pattern
+"headache, irritability, low energy, waking at night, trouble sleeping, tiredness during day",Insomnia Pattern
+"tiredness during day, headache, waking at night, trouble sleeping, difficulty concentrating, irritability",Insomnia Pattern
+"mood changes, low energy, trouble sleeping, irritability, waking at night",Insomnia Pattern
+"irritability, trouble sleeping, waking at night, headache, tiredness during day",Insomnia Pattern
+"waking at night, tiredness during day, trouble sleeping, irritability",Insomnia Pattern
+"trouble sleeping, waking at night, tiredness during day, difficulty concentrating, irritability",Insomnia Pattern
+"waking at night, tiredness during day, irritability",Insomnia Pattern
+"irritability, waking at night, headache, trouble sleeping, difficulty concentrating, tiredness during day",Insomnia Pattern
+"trouble sleeping, waking at night, tiredness during day, irritability",Insomnia Pattern
+"pain after sitting, mild leg ache, stiffness, lower back pain, pain with movement",Lower Back Strain
+"lower back pain, pain after sitting, discomfort bending, stiffness, mild leg ache, muscle tightness",Lower Back Strain
+"muscle tightness, lower back pain, stiffness, pain with movement",Lower Back Strain
+"mild leg ache, lower back pain, muscle tightness, discomfort bending",Lower Back Strain
+"mild leg ache, pain with movement, stiffness, muscle tightness, pain after sitting, discomfort bending, lower back pain",Lower Back Strain
+"muscle tightness, lower back pain, pain after sitting",Lower Back Strain
+"lower back pain, muscle tightness, pain with movement, stiffness",Lower Back Strain
+"muscle tightness, pain with movement, pain after sitting",Lower Back Strain
+"stiffness, pain after sitting, pain with movement, mild leg ache, muscle tightness, discomfort bending",Lower Back Strain
+"stiffness, lower back pain, pain with movement, muscle tightness",Lower Back Strain
+"mild leg ache, muscle tightness, pain after sitting, lower back pain, discomfort bending, stiffness",Lower Back Strain
+"pain with movement, mild leg ache, muscle tightness, pain after sitting, lower back pain",Lower Back Strain
+"mild leg ache, stiffness, pain with movement, lower back pain",Lower Back Strain
+"lower back pain, stiffness, pain after sitting, mild leg ache",Lower Back Strain
+"pain with movement, lower back pain, muscle tightness",Lower Back Strain
+"lower back pain, pain with movement, pain after sitting, stiffness, discomfort bending",Lower Back Strain
+"discomfort bending, pain after sitting, pain with movement, muscle tightness, mild leg ache, stiffness",Lower Back Strain
+"discomfort bending, stiffness, muscle tightness",Lower Back Strain
+"pain with movement, discomfort bending, stiffness, muscle tightness, pain after sitting, mild leg ache",Lower Back Strain
+"stiffness, muscle tightness, lower back pain, pain with movement, pain after sitting",Lower Back Strain
+"muscle tightness, lower back pain, mild leg ache, stiffness, pain with movement",Lower Back Strain
+"pain with movement, stiffness, lower back pain, discomfort bending, muscle tightness, pain after sitting",Lower Back Strain
+"lower back pain, stiffness, pain with movement, mild leg ache",Lower Back Strain
+"pain after sitting, mild leg ache, discomfort bending, lower back pain, stiffness",Lower Back Strain
+"muscle tightness, lower back pain, mild leg ache, pain with movement, discomfort bending, pain after sitting",Lower Back Strain
+"lower back pain, stiffness, pain with movement, muscle tightness",Lower Back Strain
+"red eyes, light sensitivity, watery eyes, eye itching, eye discharge",Conjunctivitis
+"swollen eyelids, light sensitivity, eye discharge, watery eyes, gritty feeling, eye itching, red eyes",Conjunctivitis
+"red eyes, eye itching, swollen eyelids",Conjunctivitis
+"eye itching, red eyes, eye discharge, light sensitivity, watery eyes",Conjunctivitis
+"eye itching, watery eyes, swollen eyelids, eye discharge, red eyes, light sensitivity, gritty feeling",Conjunctivitis
+"watery eyes, light sensitivity, eye discharge, red eyes",Conjunctivitis
+"swollen eyelids, red eyes, eye discharge, watery eyes, light sensitivity, gritty feeling",Conjunctivitis
+"eye discharge, watery eyes, eye itching",Conjunctivitis
+"red eyes, light sensitivity, eye discharge",Conjunctivitis
+"eye discharge, red eyes, eye itching",Conjunctivitis
+"red eyes, watery eyes, eye itching, eye discharge",Conjunctivitis
+"gritty feeling, eye discharge, swollen eyelids, light sensitivity, eye itching",Conjunctivitis
+"eye itching, light sensitivity, gritty feeling, eye discharge",Conjunctivitis
+"red eyes, eye discharge, watery eyes, eye itching",Conjunctivitis
+"watery eyes, eye itching, swollen eyelids, light sensitivity, gritty feeling",Conjunctivitis
+"eye discharge, red eyes, light sensitivity, gritty feeling, swollen eyelids",Conjunctivitis
+"eye discharge, light sensitivity, eye itching, red eyes, watery eyes",Conjunctivitis
+"eye discharge, red eyes, eye itching",Conjunctivitis
+"light sensitivity, eye itching, eye discharge, gritty feeling, red eyes, swollen eyelids",Conjunctivitis
+"eye discharge, watery eyes, red eyes, eye itching",Conjunctivitis
+"watery eyes, eye itching",Conjunctivitis
+"eye itching, eye discharge, red eyes, watery eyes",Conjunctivitis
+"swollen eyelids, watery eyes, light sensitivity, red eyes, gritty feeling, eye discharge",Conjunctivitis
+"red eyes, swollen eyelids, watery eyes, eye itching, light sensitivity",Conjunctivitis
+"eye itching, red eyes, watery eyes",Conjunctivitis
+"red eyes, eye itching, watery eyes, eye discharge",Conjunctivitis
+"ear fullness, reduced hearing, mild fever, headache, ear pain, ear pressure",Ear Infection (mild)
+"ear pain, reduced hearing, ear pressure",Ear Infection (mild)
+"ear pain, fluid sensation, reduced hearing, ear fullness, ear pressure",Ear Infection (mild)
+"irritability, ear pressure, ear pain, ear fullness, fluid sensation, reduced hearing",Ear Infection (mild)
+"fluid sensation, ear pain, ear pressure, reduced hearing",Ear Infection (mild)
+"ear pain, ear pressure, mild fever, headache",Ear Infection (mild)
+"ear pain, ear fullness, ear pressure, reduced hearing",Ear Infection (mild)
+"ear pressure, irritability, ear pain, reduced hearing, ear fullness, headache",Ear Infection (mild)
+"ear pressure, ear pain, ear fullness",Ear Infection (mild)
+"ear fullness, ear pressure, reduced hearing",Ear Infection (mild)
+"ear fullness, fluid sensation, irritability, reduced hearing",Ear Infection (mild)
+"irritability, reduced hearing, headache, fluid sensation, ear pressure",Ear Infection (mild)
+"irritability, headache, ear pressure, reduced hearing",Ear Infection (mild)
+"reduced hearing, ear fullness, ear pressure",Ear Infection (mild)
+"ear pain, mild fever, headache, reduced hearing, ear fullness",Ear Infection (mild)
+"ear fullness, ear pressure, reduced hearing",Ear Infection (mild)
+"mild fever, reduced hearing, ear pressure, ear pain, irritability",Ear Infection (mild)
+"mild fever, reduced hearing, ear fullness, ear pressure, headache",Ear Infection (mild)
+"headache, reduced hearing, mild fever, ear fullness",Ear Infection (mild)
+"reduced hearing, ear fullness, headache, fluid sensation",Ear Infection (mild)
+"fluid sensation, headache, ear pressure, mild fever, ear fullness, reduced hearing",Ear Infection (mild)
+"ear fullness, ear pain, reduced hearing, ear pressure",Ear Infection (mild)
+"ear pressure, ear pain, reduced hearing, ear fullness",Ear Infection (mild)
+"headache, irritability, reduced hearing, ear pain, fluid sensation",Ear Infection (mild)
+"reduced hearing, ear pressure",Ear Infection (mild)
+"ear pain, ear pressure, reduced hearing, ear fullness",Ear Infection (mild)
+"headache, nausea, heavy sweating, dizziness, fatigue, cool clammy skin",Heat Exhaustion
+"fast pulse, cool clammy skin, nausea, headache, fatigue, weakness, heavy sweating",Heat Exhaustion
+"heavy sweating, fast pulse, fatigue, dizziness, weakness, nausea",Heat Exhaustion
+"weakness, fatigue, dizziness, fast pulse, nausea",Heat Exhaustion
+"nausea, dizziness, heavy sweating, cool clammy skin, weakness",Heat Exhaustion
+"weakness, heavy sweating, dizziness, fatigue",Heat Exhaustion
+"muscle cramps, fatigue, weakness, headache, heavy sweating",Heat Exhaustion
+"weakness, heavy sweating, nausea, fatigue, fast pulse, dizziness, headache, muscle cramps",Heat Exhaustion
+"dizziness, heavy sweating, headache, weakness",Heat Exhaustion
+"dizziness, heavy sweating, muscle cramps, nausea",Heat Exhaustion
+"nausea, dizziness, weakness",Heat Exhaustion
+"muscle cramps, nausea, dizziness, cool clammy skin, headache, heavy sweating, fast pulse",Heat Exhaustion
+"dizziness, nausea, fast pulse, heavy sweating",Heat Exhaustion
+"headache, fast pulse, weakness, heavy sweating, dizziness",Heat Exhaustion
+"nausea, heavy sweating, dizziness, headache",Heat Exhaustion
+"heavy sweating, dizziness, weakness, nausea, headache",Heat Exhaustion
+"heavy sweating, weakness, dizziness, headache, cool clammy skin",Heat Exhaustion
+"heavy sweating, dizziness, nausea, fast pulse, headache, fatigue, weakness",Heat Exhaustion
+"weakness, cool clammy skin, dizziness, muscle cramps, headache, nausea, heavy sweating, fatigue",Heat Exhaustion
+"nausea, headache, muscle cramps, fatigue, heavy sweating, dizziness, cool clammy skin",Heat Exhaustion
+"headache, dizziness, nausea",Heat Exhaustion
+"nausea, cool clammy skin, heavy sweating, weakness, fast pulse",Heat Exhaustion
+"weakness, muscle cramps, cool clammy skin, heavy sweating, dizziness, headache, fatigue",Heat Exhaustion
+"fast pulse, headache, heavy sweating, nausea",Heat Exhaustion
+"heavy sweating, muscle cramps, cool clammy skin, weakness, dizziness, nausea, headache, fatigue",Heat Exhaustion
+"heavy sweating, weakness, dizziness, nausea, headache",Heat Exhaustion
+"bloating, breast tenderness, fatigue, lower abdominal cramps, back pain, headache",Menstrual Discomfort
+"mood changes, nausea, fatigue, lower abdominal cramps, back pain, headache",Menstrual Discomfort
+"lower abdominal cramps, bloating, breast tenderness",Menstrual Discomfort
+"back pain, fatigue",Menstrual Discomfort
+"mood changes, bloating, fatigue, headache",Menstrual Discomfort
+"fatigue, bloating, lower abdominal cramps, back pain, nausea, mood changes, headache",Menstrual Discomfort
+"fatigue, breast tenderness, nausea, lower abdominal cramps, headache",Menstrual Discomfort
+"mood changes, nausea, fatigue, headache, bloating, lower abdominal cramps, back pain",Menstrual Discomfort
+"back pain, nausea, headache, mood changes, bloating",Menstrual Discomfort
+"mood changes, bloating, back pain, nausea, fatigue, lower abdominal cramps, headache",Menstrual Discomfort
+"fatigue, lower abdominal cramps, bloating, back pain, breast tenderness",Menstrual Discomfort
+"breast tenderness, lower abdominal cramps, nausea, back pain, bloating",Menstrual Discomfort
+"nausea, bloating, lower abdominal cramps, headache, back pain, breast tenderness, fatigue",Menstrual Discomfort
+"lower abdominal cramps, bloating, breast tenderness",Menstrual Discomfort
+"fatigue, mood changes, headache, back pain, breast tenderness, lower abdominal cramps",Menstrual Discomfort
+"bloating, back pain, headache, fatigue, lower abdominal cramps",Menstrual Discomfort
+"headache, fatigue, breast tenderness, lower abdominal cramps, nausea",Menstrual Discomfort
+"breast tenderness, back pain, lower abdominal cramps, bloating, nausea, mood changes, fatigue",Menstrual Discomfort
+"nausea, bloating, back pain",Menstrual Discomfort
+"mood changes, back pain, bloating, breast tenderness",Menstrual Discomfort
+"bloating, fatigue, lower abdominal cramps",Menstrual Discomfort
+"lower abdominal cramps, back pain, fatigue, nausea, bloating",Menstrual Discomfort
+"lower abdominal cramps, fatigue, back pain, breast tenderness, bloating, headache",Menstrual Discomfort
+"lower abdominal cramps, back pain, mood changes, fatigue",Menstrual Discomfort
+"bloating, back pain, fatigue, lower abdominal cramps",Menstrual Discomfort
+"lower abdominal cramps, back pain, bloating, fatigue",Menstrual Discomfort

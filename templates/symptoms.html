@@ -1,0 +1,114 @@
+{% extends "base.html" %}
+{% block title %}Symptoms — Caretrack{% endblock %}
+{% block content %}
+<section class="page-head">
+  <p class="eyebrow">Symptom check</p>
+  <h1>How are you feeling?</h1>
+  <p class="lede">Describe your symptoms in your own words. We'll ask a few quick follow-ups before sharing guidance.</p>
+</section>
+
+<div class="stepper">
+  <div class="step active" data-step="1"><span>1</span> Describe</div>
+  <div class="step" data-step="2"><span>2</span> Refine</div>
+  <div class="step" data-step="3"><span>3</span> Guidance</div>
+</div>
+
+<section id="step-1" class="panel">
+  <label class="field-label" for="symptom-text">Tell us what's going on</label>
+  <textarea id="symptom-text" rows="4" placeholder="e.g. runny nose, headache and a bit of fever since yesterday"></textarea>
+  <div class="row">
+    <button id="analyze-btn" class="btn primary">Continue</button>
+    <span class="hint">Plain language is fine.</span>
+  </div>
+  <div id="analyze-error" class="error" hidden></div>
+</section>
+
+<section id="step-2" class="panel" hidden>
+  <h2 class="panel-title">A few quick questions</h2>
+  <p class="panel-sub">Tick anything you're also experiencing.</p>
+  <div id="follow-up-list" class="chip-grid"></div>
+
+  <div class="meta-grid">
+    <label>How many days have you felt this?
+      <input type="number" id="duration-days" min="0" max="60" value="1" />
+    </label>
+    <label>Overall, how much is it bothering you?
+      <select id="bother-level">
+        <option value="mild">A little</option>
+        <option value="moderate" selected>Moderately</option>
+        <option value="strong">A lot</option>
+      </select>
+    </label>
+  </div>
+
+  <div class="row">
+    <button id="back-1-btn" class="btn ghost">Back</button>
+    <button id="guidance-btn" class="btn primary">Get guidance</button>
+  </div>
+</section>
+
+<section id="step-3" class="panel" hidden>
+  <div id="severity-banner" class="severity-banner"></div>
+
+  <article class="guidance-card section-immediate">
+    <h2><span class="dot"></span>Do right now</h2>
+    <ul id="g-immediate"></ul>
+  </article>
+
+  <article class="guidance-card section-home">
+    <h2><span class="dot"></span>Home care</h2>
+    <ul id="g-home"></ul>
+  </article>
+
+  <article class="guidance-card section-food">
+    <h2><span class="dot"></span>Food &amp; diet</h2>
+    <div class="diet-grid">
+      <div>
+        <h4>A gentle day's plate</h4>
+        <ul id="g-meals"></ul>
+      </div>
+      <div>
+        <h4>Include more</h4>
+        <ul id="g-include" class="good"></ul>
+        <h4>Reduce for now</h4>
+        <ul id="g-reduce" class="bad"></ul>
+      </div>
+    </div>
+    <p id="g-why" class="why"></p>
+  </article>
+
+  <article class="guidance-card section-activity">
+    <h2><span class="dot"></span>Activity</h2>
+    <div class="diet-grid">
+      <div><h4>Safe</h4><ul id="g-safe" class="good"></ul></div>
+      <div><h4>Avoid</h4><ul id="g-avoid" class="bad"></ul></div>
+    </div>
+  </article>
+
+  <article class="guidance-card section-relief">
+    <h2><span class="dot"></span>General relief</h2>
+    <ul id="g-relief"></ul>
+  </article>
+
+  <article class="guidance-card section-seek">
+    <h2><span class="dot"></span>When to seek care</h2>
+    <ul id="g-seek"></ul>
+  </article>
+
+  <article class="guidance-card section-concerns">
+    <h2><span class="dot"></span>Possible concerns to consider</h2>
+    <p class="muted small">These are pattern matches, not a diagnosis.</p>
+    <ul id="g-concerns" class="concerns"></ul>
+    <p id="g-disclaimer" class="disclaimer"></p>
+  </article>
+
+  <div class="row">
+    <button id="restart-btn" class="btn ghost">Start over</button>
+    <a href="{{ url_for('chat_page') }}" class="btn">Ask a follow-up question</a>
+  </div>
+</section>
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/symptoms.js') }}"></script>
+{% endblock %}
