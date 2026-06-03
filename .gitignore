@@ -1,4 +1,25 @@
-venv
-*venv
-*__pycache__
-__pycache__
+# Virtual Environments
+venv/
+.venv/
+env/
+.env
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local uploads and data
+uploads/
+
+# Generated models
+models/*.joblib
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
